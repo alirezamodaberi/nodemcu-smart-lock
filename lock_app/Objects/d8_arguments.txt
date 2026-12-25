@@ -1,0 +1,24 @@
+--release
+--output
+D:\project\lock_app_drhesabi\lock_app\Objects
+--lib
+D:\New folder\resources_7_25\platforms\android-36\android.jar
+--min-api
+21
+D:\New folder\resources_7_25\tools\..\extras\b4a_local\unpacked-b4ashared-63914858612000\dex_v1\b4ashared.zip
+d:\new folder\resources_7_25\tools\..\extras\b4a_remote\androidx\multidex\multidex\2.0.1\unpacked-multidex-2.0.1\jars\classes.zip
+D:\New folder\resources_7_25\tools\..\extras\b4a_local\unpacked-core-63914858612000\dex_v1\core.zip
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\main$1.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\main$B4AMenuItemsClickListener.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\main$HandleKeyDelayed.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\main$ResumeMessage.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\main$WaitForLayout.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\main.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\R$drawable.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\R$style.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\R.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\starter$1.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\starter$2.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\starter$starter_BR.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\starter.dex
+D:\project\lock_app_drhesabi\lock_app\Objects\dexed\b4a\example\designerscripts\LS_a.dex
