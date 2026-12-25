@@ -7,8 +7,8 @@ A smart door lock project consisting of two parts:
 2. **Android app (B4A)** — a WebView-based client that sends HTTP requests to
    the ESP8266 to open or close the lock, protected by a password.
 
-![Circuit Schematic](schematic.PNG)
-*Figure 1: ESP8266 + relay wiring and Android app overview*
+![app](app.PNG)
+*Figure 1: mobile app*
 
 ## Features
 
